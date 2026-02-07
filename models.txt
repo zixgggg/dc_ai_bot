@@ -1,0 +1,13 @@
+arcee-ai/trinity-large-preview:free
+tngtech/deepseek-r1t2-chimera:free
+z-ai/glm-4.5-air:free
+stepfun/step-3.5-flash:free
+tngtech/deepseek-r1t-chimera:free
+nvidia/nemotron-3-nano-30b-a3b:free
+deepseek/deepseek-r1-0528:free
+tngtech/tng-r1t-chimera:free
+openai/gpt-oss-120b:free
+qwen/qwen3-coder:free
+upstage/solar-pro-3:free
+meta-llama/llama-3.3-70b-instruct:free
+arcee-ai/trinity-mini:free
